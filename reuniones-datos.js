@@ -8,7 +8,7 @@
 //  El equipo sigue trabajando en Canva como siempre.
 // ═══════════════════════════════════════════════════════════
 
-const REUNIONES_ACTUALIZADO = '2026-12-02';
+const REUNIONES_ACTUALIZADO = '2026-12-03';
 const REUNIONES = ['ECOA.RE Directorio', 'GIGNiT'];
 
 const TEMAS = [
@@ -120,7 +120,6 @@ const TEMAS = [
   { reunion: "GIGNiT", estado: "✏️ En proceso", tema: "Podcast de YouTube de GIGNiT", tarea: "Sumar los videos de regalo al podcast del canal", responsable: "", vence: "", propone: "", desde: "13/11/2026" },
   { reunion: "GIGNiT", estado: "⌛En cola", tema: "FLACSO: cuotas y Postítulo 2027", tarea: "Retomar con FLACSO las cuotas y el Postítulo 2027", responsable: "", vence: "", propone: "", desde: "13/11/2026" },
   { reunion: "GIGNiT", estado: "", tema: "Definir Participacion de GIGNiT, Patrocinador", tarea: "", responsable: "", vence: "", propone: "Miguel Brito", desde: "23/11/2026" },
-  { reunion: "GIGNiT", estado: "✅️ Listo", tema: "Libro de Actas (N° 87)", tarea: "Leerlo", responsable: "Miguel Brito", vence: "25/11/2026", propone: "Marcelo Suárez", desde: "23/11/2026" },
   { reunion: "GIGNiT", estado: "✏️ En proceso", tema: "Cursos de verano y su venta", tarea: "Definir cómo vender los tres cursos del verano", responsable: "", vence: "", propone: "Marcelo Suárez", desde: "23/11/2026" },
   { reunion: "GIGNiT", estado: "✏️ En proceso", tema: "Gancho del curso introductorio", tarea: "Reemplazar «Soy fuerte» por un mensaje que apunte al dolor", responsable: "Marcelo Suárez", vence: "25/11/2026", propone: "Alejandro Ortíz", desde: "23/11/2026" },
   { reunion: "GIGNiT", estado: "❌ Sin empezar", tema: "Presupuesto de publicidad y campaña del Postítulo", tarea: "Definir cuánto invertir en publicidad y cómo arrancar la campaña del Postítulo", responsable: "", vence: "", propone: "Alejandro Ortíz", desde: "23/11/2026" },

@@ -1,5 +1,5 @@
 // Service worker: hace que la app abra sin internet y que se pueda instalar.
-const CACHE = 'mi-dia-v69';
+const CACHE = 'mi-dia-v70';
 const ARCHIVOS = ['./', './index.html', './app.js', './programa.js', './comidas.js', './salidas.js', './planes.js', './correr.js', './reuniones-datos.js', './reuniones.js', './tareas.js', './manifest.json', './icono.svg'];
 
 self.addEventListener('install', ev => {
