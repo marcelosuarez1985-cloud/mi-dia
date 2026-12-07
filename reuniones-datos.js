@@ -8,7 +8,7 @@
 //  El equipo sigue trabajando en Canva como siempre.
 // ═══════════════════════════════════════════════════════════
 
-const REUNIONES_ACTUALIZADO = '2026-12-05';
+const REUNIONES_ACTUALIZADO = '2026-12-07';
 const REUNIONES = ['ECOA.RE Directorio', 'GIGNiT'];
 
 const TEMAS = [
@@ -66,9 +66,15 @@ const TEMAS = [
   { reunion: "ECOA.RE Directorio", estado: "❌ Sin empezar", tema: "Segundo año 2027 (Villa del Parque y Parque Chacabuco)", tarea: "Hablarlo con los estudiantes.", responsable: "Fernando Ferrara", vence: "2/12/2026", propone: "Marcelo Suárez", desde: "23/11/2026" },
   { reunion: "ECOA.RE Directorio", estado: "❌ Sin empezar", tema: "Otra cursada en Agosto en 2027 en las sedes que tenemos (villa del parque y parque chacabuco)", tarea: "Evaluar si es viable", responsable: "Todos", vence: "28/2/2027", propone: "Marcelo Suárez", desde: "23/11/2026" },
   { reunion: "ECOA.RE Directorio", estado: "✏️ En proceso", tema: "Nueva página web de ECOA.RE", tarea: "Pedir autorización a quienes aparecen en las fotos", responsable: "Alejandro Ortíz", vence: "31/12/2026", propone: "Alejandro Ortíz", desde: "23/11/2026" },
-  { reunion: "ECOA.RE Directorio", estado: "❌ Sin empezar", tema: "Libro de Actas (N° 80)", tarea: "Leerlo", responsable: "Miguel Brito", vence: "3/12/2026", propone: "Marcelo Suárez", desde: "26/11/2026" },
+  { reunion: "ECOA.RE Directorio", estado: "✅️ Listo", tema: "Libro de Actas (N° 80)", tarea: "Leerlo", responsable: "Miguel Brito", vence: "3/12/2026", propone: "Marcelo Suárez", desde: "26/11/2026" },
   { reunion: "ECOA.RE Directorio", estado: "❌ Sin empezar", tema: "Conferencias por sede en 2027", tarea: "Evaluar que cada sede haga su propia conferencia", responsable: "", vence: "", propone: "Alejandro Ortíz", desde: "26/11/2026" },
   { reunion: "ECOA.RE Directorio", estado: "❌ Sin empezar", tema: "Cupo de Claude", tarea: "Revisar el plan de Claude porque el cupo se agota", responsable: "", vence: "", propone: "Alejandro Ortíz", desde: "26/11/2026" },
+  { reunion: "ECOA.RE Directorio", estado: "❌ Sin empezar", tema: "Libro de Actas (N° 81)", tarea: "Leerlo", responsable: "Marcelo Suárez", vence: "10/12/2026", propone: "Marcelo Suárez", desde: "3/12/2026" },
+  { reunion: "ECOA.RE Directorio", estado: "✏️ En proceso", tema: "Promociones de inscripción 2027 vigentes", tarea: "Ofrecer primero la promoción de $150.000 sin matrícula y seguir a los interesados", responsable: "", vence: "", propone: "Marcelo Suárez", desde: "3/12/2026" },
+  { reunion: "ECOA.RE Directorio", estado: "❌ Sin empezar", tema: "Clases de diciembre y pago de los lugares", tarea: "Ofrecer a Parque Chacabuco hacer la clase del 19/12 en Recoleta y llevar el efectivo para pagar los lugares", responsable: "Fernando Ferrara", vence: "5/12/2026", propone: "Alejandro Ortíz", desde: "3/12/2026" },
+  { reunion: "ECOA.RE Directorio", estado: "❌ Sin empezar", tema: "Cuota 2027 y financiamiento de los intensivos", tarea: "Hacer una proyección de cuánto se recauda cobrando $150.000 y si cubre los intensivos", responsable: "", vence: "", propone: "Marcelo Suárez", desde: "3/12/2026" },
+  { reunion: "ECOA.RE Directorio", estado: "✏️ En proceso", tema: "Encuentro de fin de año del 23/12 en Clavelinas", tarea: "Invitar al staff y avisarle al lugar cuántos van", responsable: "", vence: "", propone: "Alejandro Ortíz", desde: "3/12/2026" },
+  { reunion: "ECOA.RE Directorio", estado: "✏️ En proceso", tema: "Lugar para el intensivo de junio", tarea: "Averiguar si el lugar de la Conferencia se alquila un domingo para el intensivo", responsable: "Miguel Brito", vence: "", propone: "Alejandro Ortíz", desde: "3/12/2026" },
   { reunion: "GIGNiT", estado: "⌛En cola", tema: "Diplomatura “Coaching para Líder de Equipos”", tarea: "Armar un nuevo curso", responsable: "Marcelo Suárez", vence: "30/8/2026", propone: "Marcelo Suárez", desde: "4/3/2026" },
   { reunion: "GIGNiT", estado: "⌛En cola", tema: "Proyecto Podcast", tarea: "Con los audios de las clases, realizar un podcast.", responsable: "Alejandro Ortíz", vence: "31/10/2026", propone: "Alejandro Ortíz", desde: "6/3/2026" },
   { reunion: "GIGNiT", estado: "❌ Sin empezar", tema: "Página en LinkedIn", tarea: "Crear una página de empresa.", responsable: "Alejandro Ortíz", vence: "30/10/2026", propone: "Alejandro Ortíz", desde: "26/6/2026" },
