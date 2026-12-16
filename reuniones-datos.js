@@ -8,7 +8,7 @@
 //  El equipo sigue trabajando en Canva como siempre.
 // ═══════════════════════════════════════════════════════════
 
-const REUNIONES_ACTUALIZADO = '2026-12-14';
+const REUNIONES_ACTUALIZADO = '2026-12-16';
 const REUNIONES = ['ECOA.RE Directorio', 'GIGNiT'];
 
 const TEMAS = [
@@ -51,7 +51,6 @@ const TEMAS = [
   { reunion: "ECOA.RE Directorio", estado: "❌ Sin empezar", tema: "Otra cursada en Agosto en 2027 en las sedes que tenemos (villa del parque y parque chacabuco)", tarea: "Evaluar si es viable", responsable: "Todos", vence: "28/2/2027", propone: "Marcelo Suárez", desde: "23/11/2026" },
   { reunion: "ECOA.RE Directorio", estado: "❌ Sin empezar", tema: "Conferencias por sede en 2027", tarea: "Evaluar que cada sede haga su propia conferencia", responsable: "Alejandro Ortíz", vence: "30/6/2027", propone: "Alejandro Ortíz", desde: "26/11/2026" },
   { reunion: "ECOA.RE Directorio", estado: "❌ Sin empezar", tema: "Libro de Actas (N° 81)", tarea: "Leerlo", responsable: "Marcelo Suárez", vence: "10/12/2026", propone: "Marcelo Suárez", desde: "3/12/2026" },
-  { reunion: "ECOA.RE Directorio", estado: "✅️ Listo", tema: "Promociones de inscripción 2027 vigentes", tarea: "Ofrecer primero la promoción de $150.000 sin matrícula y seguir a los interesados", responsable: "Marcelo Suárez", vence: "7/12/2026", propone: "Marcelo Suárez", desde: "3/12/2026" },
   { reunion: "ECOA.RE Directorio", estado: "❌ Sin empezar", tema: "Cuota 2027 y financiamiento de los intensivos", tarea: "Hacer una proyección de cuánto se recauda cobrando $150.000 y si cubre los intensivos", responsable: "", vence: "", propone: "Marcelo Suárez", desde: "3/12/2026" },
   { reunion: "ECOA.RE Directorio", estado: "✅️ Listo", tema: "Encuentro de fin de año del 23/12 en Clavelinas", tarea: "Invitar al staff y avisarle al lugar cuántos van", responsable: "Fernando Ferrara", vence: "10/12/2026", propone: "Alejandro Ortíz", desde: "3/12/2026" },
   { reunion: "ECOA.RE Directorio", estado: "✅️ Listo", tema: "Libro de Actas (N° 82)", tarea: "Leerlo", responsable: "Fernando Ferrara", vence: "10/12/2026", propone: "Marcelo Suárez", desde: "7/12/2026" },
@@ -61,13 +60,21 @@ const TEMAS = [
   { reunion: "ECOA.RE Directorio", estado: "❌ Sin empezar", tema: "Actas automáticas y carga de Canva", tarea: "Reactivar la tarea de actas de la compu de Miguel y revisar su cuenta de Canva", responsable: "Miguel Brito", vence: "", propone: "Miguel Brito", desde: "7/12/2026" },
   { reunion: "ECOA.RE Directorio", estado: "✅️ Listo", tema: "Software: Nuevos estudiantes", tarea: "Mostrar los nuevos campos.", responsable: "Alejandro Ortíz", vence: "10/12/2026", propone: "Alejandro Ortíz", desde: "10/12/2026" },
   { reunion: "ECOA.RE Directorio", estado: "✅️ Listo", tema: "Campaña de META", tarea: "Presentación del plan.", responsable: "Alejandro Ortíz", vence: "10/12/2026", propone: "Alejandro Ortíz", desde: "10/12/2026" },
-  { reunion: "ECOA.RE Directorio", estado: "❌ Sin empezar", tema: "Libro de Actas (N° 83)", tarea: "Leerlo", responsable: "Alejandro Ortíz", vence: "14/12/2026", propone: "Marcelo Suárez", desde: "10/12/2026" },
+  { reunion: "ECOA.RE Directorio", estado: "✅️ Listo", tema: "Libro de Actas (N° 83)", tarea: "Leerlo", responsable: "Alejandro Ortíz", vence: "14/12/2026", propone: "Marcelo Suárez", desde: "10/12/2026" },
   { reunion: "ECOA.RE Directorio", estado: "✅️ Listo", tema: "Reuniones de Consejo de fin de año", tarea: "Cancelar los jueves 24 y 31 de diciembre y sumar el miércoles 30", responsable: "", vence: "10/12/2026", propone: "Marcelo Suárez", desde: "10/12/2026" },
   { reunion: "ECOA.RE Directorio", estado: "❌ Sin empezar", tema: "Supervisión de las IA y nuevos acuerdos", tarea: "Definir los roles de cada socio y qué IA supervisa cada uno", responsable: "", vence: "", propone: "Marcelo Suárez", desde: "10/12/2026" },
   { reunion: "ECOA.RE Directorio", estado: "✅️ Listo", tema: "Primer encuentro de ingresantes 2027", tarea: "Evaluar un encuentro de bienvenida para presentar el perfil de graduado", responsable: "Todos", vence: "14/12/2026", propone: "Marcelo Suárez", desde: "10/12/2026" },
   { reunion: "ECOA.RE Directorio", estado: "❌ Sin empezar", tema: "Clase en video como regalo de la campaña", tarea: "Armar la clase-regalo con los temas de los cuatro pilares de dolores", responsable: "Marcelo Suárez", vence: "", propone: "Marcelo Suárez", desde: "10/12/2026" },
   { reunion: "ECOA.RE Directorio", estado: "❌ Sin empezar", tema: "Devoluciones de guías con IA desde 2027", tarea: "Terminar las devoluciones de 2026 y usar la IA con supervisión desde marzo", responsable: "", vence: "", propone: "Marcelo Suárez", desde: "10/12/2026" },
-  { reunion: "ECOA.RE Directorio", estado: "❌ Sin empezar", tema: "Diplomas de fin de año", tarea: "Bajar los diplomas nuevos y hacerlos con Claude Design para imprimir", responsable: "Fernando Ferrara", vence: "14/12/2026", propone: "Marcelo Suárez", desde: "10/12/2026" },
+  { reunion: "ECOA.RE Directorio", estado: "✏️ En proceso", tema: "Diplomas de fin de año", tarea: "Bajar los diplomas nuevos y hacerlos con Claude Design para imprimir", responsable: "Fernando Ferrara", vence: "14/12/2026", propone: "Marcelo Suárez", desde: "10/12/2026" },
+  { reunion: "ECOA.RE Directorio", estado: "❌ Sin empezar", tema: "Libro de Actas (N° 84)", tarea: "Leerlo", responsable: "Miguel Brito", vence: "17/12/2026", propone: "Marcelo Suárez", desde: "14/12/2026" },
+  { reunion: "ECOA.RE Directorio", estado: "✏️ En proceso", tema: "Formulario de inscripción 2027", tarea: "Corregir cuotas de 2.º año y actualizaciones (febrero, mayo, agosto y noviembre)", responsable: "Fernando Ferrara", vence: "", propone: "Fernando Ferrara", desde: "14/12/2026" },
+  { reunion: "ECOA.RE Directorio", estado: "✅️ Listo", tema: "Encuentro con el mentor: formato", tarea: "Mantenerlo individual y avisar antes de cambiar el acuerdo", responsable: "", vence: "14/12/2026", propone: "Marcelo Suárez", desde: "14/12/2026" },
+  { reunion: "ECOA.RE Directorio", estado: "✏️ En proceso", tema: "Aulas de FLACSO 2027", tarea: "Pedirle a Charlie que confirme las aulas de marzo y agosto", responsable: "Alejandro Ortíz", vence: "", propone: "Alejandro Ortíz", desde: "14/12/2026" },
+  { reunion: "ECOA.RE Directorio", estado: "❌ Sin empezar", tema: "Sostenibilidad e impuestos", tarea: "Hablar con Pablo sobre costos e impuestos", responsable: "Marcelo Suárez", vence: "", propone: "Marcelo Suárez", desde: "14/12/2026" },
+  { reunion: "ECOA.RE Directorio", estado: "❌ Sin empezar", tema: "Seguimiento de regalos de la campaña", tarea: "Sumar a la secuencia de María el seguimiento de quien pide un regalo", responsable: "Marcelo Suárez", vence: "", propone: "Marcelo Suárez", desde: "14/12/2026" },
+  { reunion: "ECOA.RE Directorio", estado: "✏️ En proceso", tema: "Video de segundo año", tarea: "Sumar fragmentos de testimonios al video", responsable: "Fernando Ferrara", vence: "19/12/2026", propone: "Marcelo Suárez", desde: "14/12/2026" },
+  { reunion: "ECOA.RE Directorio", estado: "✏️ En proceso", tema: "Desafío de Thriller", tarea: "Definir quién hace de Michael", responsable: "Marcelo Suárez", vence: "17/12/2026", propone: "Marcelo Suárez", desde: "14/12/2026" },
   { reunion: "GIGNiT", estado: "⌛En cola", tema: "Diplomatura “Coaching para Líder de Equipos”", tarea: "Armar un nuevo curso", responsable: "Marcelo Suárez", vence: "30/8/2026", propone: "Marcelo Suárez", desde: "4/3/2026" },
   { reunion: "GIGNiT", estado: "⌛En cola", tema: "Proyecto Podcast", tarea: "Con los audios de las clases, realizar un podcast.", responsable: "Alejandro Ortíz", vence: "31/10/2026", propone: "Alejandro Ortíz", desde: "6/3/2026" },
   { reunion: "GIGNiT", estado: "❌ Sin empezar", tema: "Página en LinkedIn", tarea: "Crear una página de empresa.", responsable: "Alejandro Ortíz", vence: "30/10/2026", propone: "Alejandro Ortíz", desde: "26/6/2026" },
@@ -125,8 +132,14 @@ const TEMAS = [
   { reunion: "GIGNiT", estado: "❌ Sin empezar", tema: "Difusión del Postítulo con directores de sedes", tarea: "Evaluar ofrecer a los directores de sedes un porcentaje por inscripto al Postítulo", responsable: "Marcelo Suárez", vence: "", propone: "Marcelo Suárez", desde: "2/12/2026" },
   { reunion: "GIGNiT", estado: "✏️ En proceso", tema: "Registro de pagos, ahorros y gastos pendientes", tarea: "Anotar a qué mes corresponde cada pago y definir los gastos pendientes", responsable: "", vence: "", propone: "Miguel Brito", desde: "2/12/2026" },
   { reunion: "GIGNiT", estado: "✏️ En proceso", tema: "Cierre del Postítulo", tarea: "Reunir los informes, fotos y videos de cada grupo para emitir los títulos", responsable: "", vence: "", propone: "Alejandro Ortíz", desde: "2/12/2026" },
-  { reunion: "GIGNiT", estado: "❌ Sin empezar", tema: "Libro de Actas (N° 92)", tarea: "Leerlo", responsable: "Alejandro Ortíz", vence: "9/12/2026", propone: "Marcelo Suárez", desde: "4/12/2026" },
+  { reunion: "GIGNiT", estado: "✅️ Listo", tema: "Libro de Actas (N° 92)", tarea: "Leerlo", responsable: "Alejandro Ortíz", vence: "9/12/2026", propone: "Marcelo Suárez", desde: "4/12/2026" },
   { reunion: "GIGNiT", estado: "✏️ En proceso", tema: "Tarea de actas en la compu de Miguel", tarea: "Reiniciar la compu de Miguel y revisar por qué la tarea no cargó Canva", responsable: "Miguel Brito", vence: "4/12/2026", propone: "Alejandro Ortíz", desde: "4/12/2026" },
   { reunion: "GIGNiT", estado: "❌ Sin empezar", tema: "Acreditación ante la ICF", tarea: "Averiguar qué pide la ICF para una doble acreditación", responsable: "", vence: "", propone: "Alejandro Ortíz", desde: "4/12/2026" },
   { reunion: "GIGNiT", estado: "❌ Sin empezar", tema: "Registro de la marca GIGNiT", tarea: "Registrar la marca GIGNiT", responsable: "", vence: "", propone: "Miguel Brito", desde: "4/12/2026" },
+  { reunion: "GIGNiT", estado: "❌ Sin empezar", tema: "Libro de Actas (N° 93)", tarea: "Leerlo", responsable: "Miguel Brito", vence: "16/12/2026", propone: "Marcelo Suárez", desde: "14/12/2026" },
+  { reunion: "GIGNiT", estado: "✏️ En proceso", tema: "Cerebro del Postítulo en María", tarea: "Cargar el Postítulo en María y conectarlo con Notion", responsable: "Alejandro Ortíz", vence: "31/12/2026", propone: "Alejandro Ortíz", desde: "14/12/2026" },
+  { reunion: "GIGNiT", estado: "✏️ En proceso", tema: "Nuevo enfoque de Coaching y Liderazgo", tarea: "Terminar las clases, la landing y los carruseles con el enfoque en los miedos", responsable: "Marcelo Suárez", vence: "", propone: "Marcelo Suárez", desde: "14/12/2026" },
+  { reunion: "GIGNiT", estado: "✏️ En proceso", tema: "Tarjeta virtual de fin de año", tarea: "Mandar la tarjeta virtual a los estudiantes", responsable: "", vence: "", propone: "Alejandro Ortíz", desde: "14/12/2026" },
+  { reunion: "GIGNiT", estado: "✏️ En proceso", tema: "Curso de Mindfulness con certificación de instructor", tarea: "Definir con el equipo el enfoque del curso y la landing", responsable: "Miguel Brito", vence: "16/12/2026", propone: "Miguel Brito", desde: "14/12/2026" },
+  { reunion: "GIGNiT", estado: "✏️ En proceso", tema: "Encuentro del 23/12 en Clavelinas", tarea: "Confirmar a Clavelinas la reunión y la cantidad de personas", responsable: "Miguel Brito", vence: "14/12/2026", propone: "Miguel Brito", desde: "14/12/2026" },
 ];
