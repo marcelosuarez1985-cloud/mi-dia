@@ -59,18 +59,14 @@ en `sw.js` (`mi-dia-v9` → `mi-dia-v10`), o los teléfonos siguen con la copia 
 
 ## Los temas de reunión se actualizan solos
 
-Todos los días a las 7:05 de la mañana, la computadora:
+Los lunes, miércoles, jueves y viernes a las 17, la computadora:
 
-1. baja los dos libros de actas de Canva (la página 2 de cada tablero),
+1. lee en Notion las tareas de los dos Consejos (ECOA.RE y GIGNiT),
 2. arma de nuevo la lista de temas,
 3. y publica la app **sólo si algo cambió**.
 
-Vos no tenés que hacer nada. El equipo sigue cargando los temas en Canva
-como siempre.
-
-Si querés forzarlo a mano en algún momento:
-
-    sh herramientas/actualizar-reuniones.sh "ECOA.RE Directorio=ruta/a.csv" "GIGNiT=ruta/b.csv"
+Vos no tenés que hacer nada: alcanza con que las tareas estén en Notion.
+Canva ya no se usa para esto (desde el 17/12/2026).
 
 Una aclaración: esto corre mientras la aplicación de Claude esté abierta.
 Si la computadora estuvo apagada, se pone al día la próxima vez que la abras.

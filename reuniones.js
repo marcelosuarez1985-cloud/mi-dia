@@ -2,11 +2,11 @@
 //  Temas de reunión — la lógica
 //
 //  Los datos NO están acá: están en reuniones-datos.js, que se genera solo
-//  desde los tableros de Canva. Este archivo sí se edita a mano.
+//  desde las tareas de los Consejos en Notion. Este archivo sí se edita a mano.
 //
 //  Estados tal como los usa el equipo:
-//    ✅️ Listo · 🚮 Descartado · ✏️ En proceso · ⌛ En cola
-//    ❌ Sin empezar · 🔁 Recurrente · (vacío) = sin categorizar
+//    ✅️ Hecho · ✏️ En proceso · ❌ Sin empezar · 🔴 No llegué
+//    (vacío) = sin categorizar
 // ═══════════════════════════════════════════════════════════
 
 // dd/m/yyyy → número comparable aaaammdd. Devuelve 0 si no hay fecha.
@@ -26,13 +26,13 @@ function diasHasta(f, hoyClave) {
   return Math.round((a - b) / 86400000);
 }
 
-const CERRADO = /Listo|Descartado/;
+const CERRADO = /Hecho|Listo|Descartado/;
 // Los temas recurrentes no tienen una fecha límite real: no se evalúan por fecha.
 const RECURRENTE = /Recurrente/;
 
 // Un tema es de Marce si él es el responsable, o si el responsable es "Todos"
 // (ahí él es el responsable de que se cumpla). Se resalta en la app.
-const MIO = /marcelo|todos/i;
+const MIO = /^marce|todos/i;
 function esMio(t) { return MIO.test(t.responsable || ''); }
 
 // Agrupa los temas por urgencia. Cada tema aparece una sola vez,

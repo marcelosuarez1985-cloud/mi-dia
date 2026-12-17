@@ -2,8 +2,8 @@
 //  Tareas de la semana — lo que Marce tiene que hacer
 //
 //  Tres fuentes, en una sola lista ordenada por prioridad:
-//    1. Los temas de Canva que son suyos o de "Todos" y siguen abiertos
-//       (salen de reuniones-datos.js; lo Listo o Descartado no entra nunca).
+//    1. Los temas de los Consejos (Notion) que son suyos o de "Todos" y siguen abiertos
+//       (salen de reuniones-datos.js; lo Hecho no entra nunca).
 //    2. TAREAS_MARCE: las que él me dicta y yo cargo acá.
 //    3. Las que agrega desde el teléfono (quedan guardadas en ese teléfono).
 //
@@ -11,7 +11,7 @@
 //  a aparecer. Lo que está hecho, está hecho: nunca se rearma como pendiente.
 // ═══════════════════════════════════════════════════════════
 
-// Dominios de la vida: cada tarea pertenece a uno. Lo de Canva es siempre Laboral.
+// Dominios de la vida: cada tarea pertenece a uno. Lo de los Consejos es siempre Laboral.
 const DOMINIOS = {
   Laboral:  '💼',
   Hogar:    '🏠',
@@ -91,7 +91,7 @@ function listaDeTareas(hoyClave) {
     for (const t of [].concat(g.vencidos, g.porVencer, g.faltaCompletar, g.enMarcha)) {
       if (!t.mio) continue;
       todas.push({
-        id: 'canva:' + t.reunion + ':' + t.tema + ':' + t.tarea,
+        id: 'notion:' + t.id,
         texto: t.tema, nota: t.tarea, vence: t.vence, dias: t.dias,
         origen: t.reunion, deTodos: /todos/i.test(t.responsable), dominio: 'Laboral'
       });
